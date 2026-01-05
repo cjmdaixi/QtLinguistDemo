@@ -2,6 +2,8 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QActionGroup>
+#include <QTranslator>
 
 namespace Ui {
 class MainWindow;
@@ -17,8 +19,17 @@ public:
 private slots:
     void on_spinBox_valueChanged(int arg1);
     void on_lineEdit_textChanged(const QString &arg1);
+    void on_actionChinese_triggered();
+    void on_actionEnglish_triggered();
+    void on_actionGerman_triggered();
+    void on_actionRussian_triggered();
+protected:
+    void changeEvent(QEvent *event) override; // Declare the override
+
 private:
     Ui::MainWindow *ui;
+    QTranslator currentTranslator;
+    QActionGroup *languageGroup;
 };
 
 #endif // MAINWINDOW_H
