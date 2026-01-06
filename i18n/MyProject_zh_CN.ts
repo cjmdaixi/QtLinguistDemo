@@ -4,9 +4,9 @@
 <context>
     <name>MainWindow</name>
     <message numerus="yes">
-        <location filename="../../mainwindow.cpp" line="18"/>
-        <location filename="../../mainwindow.cpp" line="29"/>
-        <location filename="../../mainwindow.cpp" line="34"/>
+        <location filename="../../mainwindow.cpp" line="19"/>
+        <location filename="../../mainwindow.cpp" line="30"/>
+        <location filename="../../mainwindow.cpp" line="35"/>
         <source>用户%1有%n条信息</source>
         <translation type="unfinished">
             <numerusform></numerusform>
